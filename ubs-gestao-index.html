@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UBS Gestão | Demonstração</title>
+<style>
+:root{--blue:#1d5c96;--navy:#123c69;--bg:#f4f7fb;--line:#e4eaf0}*{box-sizing:border-box}body{margin:0;font:14px Arial,sans-serif;background:var(--bg);color:#243b53}.app{display:flex;min-height:100vh}.side{width:220px;background:var(--navy);color:white;padding:22px 14px}.brand{font-size:19px;font-weight:bold;padding:8px 10px 28px}.nav{display:block;width:100%;padding:12px;margin:4px 0;border:0;border-radius:7px;text-align:left;background:transparent;color:#dce9f5;cursor:pointer}.nav.active,.nav:hover{background:#ffffff22;color:white}.main{flex:1;min-width:0}.top{background:white;padding:20px 26px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}.content{padding:26px;max-width:1200px;margin:auto}h1{font-size:24px;color:#183b60;margin:0 0 6px}.sub{color:#75869a;font-size:12px}.head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:20px;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:17px}.card{background:white;border:1px solid var(--line);border-radius:10px;padding:16px}.label{font-size:12px;color:#718096}.num{font-size:28px;font-weight:bold;color:#183b60;margin:12px 0}.btn{padding:9px 13px;border:1px solid #d5e0eb;border-radius:7px;background:white;color:#294965;cursor:pointer;font-weight:bold;font-size:12px}.primary{background:var(--blue);color:white;border-color:var(--blue)}.tablewrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:9px}table{width:100%;border-collapse:collapse;min-width:560px}th,td{text-align:left;padding:13px;border-bottom:1px solid #edf1f5;font-size:12px}th{background:#f7f9fc;color:#718096;text-transform:uppercase;font-size:10px}.pill{display:inline-block;padding:4px 8px;border-radius:20px;background:#edf3fa;color:#315f88;font-size:10px}.green{background:#e5f5ed;color:#23734c}.yellow{background:#fff4d9;color:#986b16}.red{background:#fdeaea;color:#a33b3b}.notice{padding:12px;background:#eff6fc;border:1px solid #d8e8f7;border-radius:8px;color:#365c7d;font-size:12px;margin-bottom:15px}.toolbar{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}.field{padding:9px;border:1px solid #dce4ec;border-radius:7px;background:white}.search{flex:1;min-width:180px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.bar{height:9px;background:#edf2f7;border-radius:9px;margin:9px 0 16px;overflow:hidden}.bar i{display:block;height:100%;background:#4388c4}.row{padding:11px 0;border-bottom:1px solid #edf1f5;font-size:12px}.modalbg{display:none;position:fixed;inset:0;background:#10253c88;align-items:center;justify-content:center;padding:15px}.modal{background:white;padding:22px;border-radius:12px;width:min(430px,100%)}.modal label{display:block;font-size:12px;margin:12px 0 5px}.modal input,.modal select{width:100%;padding:10px;border:1px solid #dce4ec;border-radius:7px}.actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.meds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.muted{font-size:11px;color:#8391a2}@media(max-width:760px){.side{width:62px;padding:15px 6px}.brand{font-size:0;padding:8px 10px 25px}.brand:after{content:'+';font-size:24px}.nav{font-size:0;text-align:center;padding:13px 3px}.nav: first-letter{font-size:17px}.cards{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.meds{grid-template-columns:1fr 1fr}.content{padding:17px 12px}.top{padding:16px}}@media(max-width:420px){.meds{grid-template-columns:1fr}}
+
+#privacy-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;max-width:760px;margin:auto;background:white;border:1px solid #d8e2ec;border-radius:12px;padding:16px;box-shadow:0 8px 30px #10253c22;display:none}
+#privacy-banner p{font-size:12px;line-height:1.5;color:#52677d;margin:6px 0 12px}
+.privacy-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:520px){#privacy-banner{left:8px;right:8px;bottom:8px}.privacy-actions>*{flex:1}}
+</style></head><body>
+<div class="app"><aside class="side"><div class="brand">＋ UBS Gestão</div>
+<button class="nav active" data-page="home">▦　Visão geral</button><button class="nav" data-page="patients">♙　Pacientes</button><button class="nav" data-page="queue">☷　Fila de atendimento</button><button class="nav" data-page="care">✚　Atendimentos</button><button class="nav" data-page="pharmacy">▣　Farmácia</button><button class="nav" data-page="reports">▤　Relatórios</button><p class="muted" style="color:#c0d2e3;margin:30px 9px">UBS Miguel Francisco Milan<br>Ambiente demonstrativo<br>Dados fictícios</p></aside>
+<main class="main"><header class="top"><span>UBS Gestão / <b id="crumb">Visão geral</b></span><span>◉ Administrador</span></header><section class="content" id="view"></section></main></div>
+<aside id="privacy-banner" role="dialog" aria-label="Preferências de privacidade">
+<strong>Privacidade e análise de navegação</strong>
+<p>Podemos utilizar ferramentas de análise para contabilizar visitas e entender quais áreas do protótipo são mais utilizadas. Esses recursos são opcionais. Não configuramos o envio de nomes, CPF ou informações de saúde para essas ferramentas. Você pode aceitar ou recusar.</p>
+<div class="privacy-actions"><button class="btn" id="reject-analytics">Recusar</button><button class="btn primary" id="accept-analytics">Aceitar análise</button></div>
+</aside>
+<div class="modalbg" id="modalbg"><form class="modal" id="form"><h3 id="mtitle">Novo registro</h3><div id="fields"></div><div class="actions"><button type="button" class="btn" id="close">Cancelar</button><button class="btn primary">Salvar</button></div></form></div>
+<script>
+// CONFIGURAÇÃO: Google Analytics 4.
+const ANALYTICS_CONFIG = { ga4Id: 'G-K94Y8GXX9N' };
+const ANALYTICS_CONSENT_KEY = 'ubs-analytics-consent';
+let analyticsStarted = false;
+function trackEvent(eventName, params={}) {
+  if (!analyticsStarted) return;
+  // Enviamos somente nomes de eventos e módulos; nunca dados digitados nos formulários.
+  if (typeof window.gtag === 'function') window.gtag('event', eventName, params);
+}
+function startAnalytics() {
+  if (analyticsStarted) return;
+  const gaId=ANALYTICS_CONFIG.ga4Id;
+  if (gaId && !gaId.includes('XXXXXXXXXX')) {
+    const ga=document.createElement('script'); ga.async=true;
+    ga.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(gaId);
+    document.head.appendChild(ga);
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){window.dataLayer.push(arguments)};
+    window.gtag('js',new Date()); window.gtag('config',gaId,{send_page_view:false});
+  }
+  analyticsStarted=true;
+  trackEvent('prototype_visit',{page_module:'home'});
+}
+function setAnalyticsConsent(accepted) {
+  try { localStorage.setItem(ANALYTICS_CONSENT_KEY,accepted?'accepted':'rejected'); } catch(e) {}
+  $('privacy-banner').style.display='none';
+  if (accepted) startAnalytics();
+}
+function initPrivacy() {
+  let choice=null; try { choice=localStorage.getItem(ANALYTICS_CONSENT_KEY); } catch(e) {}
+  if (choice==='accepted') startAnalytics();
+  else if (choice!=='rejected') $('privacy-banner').style.display='block';
+  $('accept-analytics').onclick=()=>setAnalyticsConsent(true);
+  $('reject-analytics').onclick=()=>setAnalyticsConsent(false);
+}
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const defaults={patients:[{id:1,name:'Ana Paula Ribeiro',cpf:'***.421.***-**',phone:'(19) 99912-3456',status:'Em atendimento'},{id:2,name:'Carlos Eduardo Santos',cpf:'***.823.***-**',phone:'(19) 99876-5432',status:'Aguardando'},{id:3,name:'Mariana Oliveira Costa',cpf:'***.193.***-**',phone:'(19) 99765-4321',status:'Aguardando'},{id:4,name:'João Pedro Almeida',cpf:'***.765.***-**',phone:'(19) 99654-3210',status:'Concluído'}],queue:[{id:1,name:'Carlos Eduardo Santos',type:'Consulta médica',time:'08:10',status:'Aguardando'},{id:2,name:'Mariana Oliveira Costa',type:'Enfermagem',time:'08:25',status:'Aguardando'},{id:3,name:'Ana Paula Ribeiro',type:'Consulta médica',time:'08:30',status:'Em atendimento'}],meds:[{name:'Paracetamol 500 mg',stock:120,min:30},{name:'Dipirona 500 mg',stock:85,min:30},{name:'Soro fisiológico 0,9%',stock:18,min:25},{name:'Ibuprofeno 600 mg',stock:64,min:20}],disp:[{patient:'João Pedro Almeida',medicine:'Paracetamol 500 mg',qty:10,date:'Hoje, 08:42'}]};
+const load=k=>{try{return JSON.parse(localStorage.getItem('ubs-'+k))||defaults[k]}catch{return defaults[k]}};
+let patients=load('patients'),queue=load('queue'),meds=load('meds'),disp=load('disp'),page='home',action='';
+function save(){Object.entries({patients,queue,meds,disp}).forEach(([k,v])=>localStorage.setItem('ubs-'+k,JSON.stringify(v)))}
+function pill(s){return `<span class="pill ${s==='Concluído'?'green':s==='Em atendimento'?'yellow':s==='Estoque baixo'?'red':''}">${esc(s)}</span>`}
+function head(t,s,btn=''){return `<div class="head"><div><h1>${t}</h1><div class="sub">${s}</div></div>${btn}</div>`}
+function add(t,a){return `<button class="btn primary" data-add="${a}">＋ ${t}</button>`}
+function render(){let v='';
+if(page==='home')v=head('Visão geral','Acompanhe os principais indicadores da unidade.','<span class="pill green">● Ambiente demonstrativo</span>')+`<div class="cards"><div class="card"><div class="label">Pacientes cadastrados</div><div class="num">${1248+patients.length}</div><div class="muted">Base ilustrativa</div></div><div class="card"><div class="label">Atendimentos hoje</div><div class="num">${12+queue.filter(x=>x.status==='Concluído').length}</div><div class="muted">Registros do dia</div></div><div class="card"><div class="label">Aguardando</div><div class="num">${queue.filter(x=>x.status==='Aguardando').length}</div><div class="muted">Na fila atual</div></div><div class="card"><div class="label">Estoque baixo</div><div class="num">${meds.filter(x=>x.stock<x.min).length}</div><div class="muted">Itens para atenção</div></div></div><div class="cols"><div class="card"><b>Movimentação de atendimentos</b><p class="muted">Concluídos · 68%</p><div class="bar"><i style="width:68%"></i></div><p class="muted">Em andamento · 22%</p><div class="bar"><i style="width:22%;background:#d9a84c"></i></div><p class="muted">Aguardando · 10%</p><div class="bar"><i style="width:10%;background:#85a9c8"></i></div></div><div class="card"><b>Atividades recentes</b><div class="row">● Atendimento registrado <span class="muted">· Consulta médica</span></div><div class="row">● Dispensação realizada <span class="muted">· Farmácia</span></div><div class="row">● Paciente recebido <span class="muted">· Recepção</span></div></div></div><div class="card" style="margin-top:14px"><b>Próximos pacientes</b>${queue.filter(x=>x.status!=='Concluído').slice(0,3).map(x=>`<div class="row">${esc(x.name)} <span class="muted">· ${esc(x.type)}</span> ${pill(x.status)}</div>`).join('')}</div>`;
+if(page==='patients')v=head('Cadastro de pacientes','Consulte e gerencie registros fictícios.',add('Novo paciente','patient'))+'<div class="notice">Todos os dados são fictícios e destinados à demonstração acadêmica.</div><div class="toolbar"><input class="field search" id="search" placeholder="Buscar por nome ou CPF"><select class="field" id="filter"><option value="">Todos os status</option><option>Aguardando</option><option>Em atendimento</option><option>Concluído</option></select></div><div class="tablewrap"><table><thead><tr><th>Paciente</th><th>CPF fictício</th><th>Contato</th><th>Status</th></tr></thead><tbody id="prows">${patientRows(patients)}</tbody></table></div>';
+if(page==='queue')v=head('Fila de atendimento','Acompanhe a chegada e a movimentação dos pacientes.',add('Registrar chegada','arrival'))+`<div class="cards"><div class="card"><div class="label">Aguardando</div><div class="num">${queue.filter(x=>x.status==='Aguardando').length}</div></div><div class="card"><div class="label">Em atendimento</div><div class="num">${queue.filter(x=>x.status==='Em atendimento').length}</div></div><div class="card"><div class="label">Concluídos</div><div class="num">${queue.filter(x=>x.status==='Concluído').length}</div></div></div><div class="toolbar"><button class="btn" data-call>Chamar próximo paciente</button></div><div class="tablewrap"><table><thead><tr><th>Paciente</th><th>Serviço</th><th>Chegada</th><th>Status</th><th>Ação</th></tr></thead><tbody>${queue.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.type)}</td><td>${esc(x.time)}</td><td>${pill(x.status)}</td><td>${x.status==='Concluído'?'—':`<button class="btn" data-change="${x.id}">${x.status==='Aguardando'?'Iniciar':'Concluir'}</button>`}</td></tr>`).join('')}</tbody></table></div>`;
+if(page==='care')v=head('Atendimentos','Acompanhamento do fluxo de atendimento.')+'<div class="notice">Módulo demonstrativo de organização administrativa. Não registra diagnóstico, prescrição ou prontuário clínico.</div><div class="card"><b>Pacientes em atendimento</b>'+queue.filter(x=>x.status==='Em atendimento').map(x=>`<div class="row">${esc(x.name)} <span class="muted">· ${esc(x.type)}</span> ${pill(x.status)} <button class="btn" data-change="${x.id}">Finalizar</button></div>`).join('')+'</div>';
+if(page==='pharmacy')v=head('Gestão de farmácia','Consulte estoque e registre dispensações.',add('Nova dispensação','dispense'))+'<div class="notice">Estoque e registros ilustrativos. Não representam o inventário real da unidade.</div><div class="meds">'+meds.map(m=>`<div class="card"><b>${esc(m.name)}</b><div class="num">${m.stock}</div><div class="muted">Unidades disponíveis</div>${pill(m.stock<m.min?'Estoque baixo':'Estoque adequado')}</div>`).join('')+'</div><div class="card" style="margin-top:15px"><b>Dispensações recentes</b>'+disp.map(d=>`<div class="row">${esc(d.patient)} · ${esc(d.medicine)} · ${d.qty} un. <span class="muted">${esc(d.date)}</span></div>`).join('')+'</div>';
+if(page==='reports')v=head('Relatórios e indicadores','Informações resumidas para apoiar a gestão.')+'<div class="cards"><div class="card"><div class="label">Atendimentos no período</div><div class="num">248</div></div><div class="card"><div class="label">Consultas médicas</div><div class="num">112</div></div><div class="card"><div class="label">Enfermagem</div><div class="num">86</div></div><div class="card"><div class="label">Outros serviços</div><div class="num">50</div></div></div><div class="card"><b>Atendimentos por serviço</b><p class="muted">Consulta médica · 45%</p><div class="bar"><i style="width:45%"></i></div><p class="muted">Enfermagem · 35%</p><div class="bar"><i style="width:35%"></i></div><p class="muted">Vacinação · 20%</p><div class="bar"><i style="width:20%"></i></div><p class="muted">Indicadores fictícios, não representam estatísticas reais da UBS.</p><button class="btn" onclick="window.print()">Imprimir / salvar relatório</button></div>';
+$('view').innerHTML=v}
+function patientRows(list){return list.map(p=>`<tr><td><b>${esc(p.name)}</b></td><td>${esc(p.cpf)}</td><td>${esc(p.phone)}</td><td>${pill(p.status)}</td></tr>`).join('')||'<tr><td colspan="4">Nenhum paciente encontrado.</td></tr>'}
+function go(p){page=p;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('crumb').textContent=({home:'Visão geral',patients:'Pacientes',queue:'Fila de atendimento',care:'Atendimentos',pharmacy:'Farmácia',reports:'Relatórios'})[p];trackEvent('module_view',{page_module:p});render()}
+document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>go(b.dataset.page));
+function modal(title,fields,a){$('mtitle').textContent=title;$('fields').innerHTML=fields;$('modalbg').style.display='flex';action=a}
+function close(){ $('modalbg').style.display='none';$('form').reset();action=''}
+$('close').onclick=close;$('modalbg').onclick=e=>{if(e.target===$('modalbg'))close()};
+$('form').onsubmit=e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.target));
+if(action==='patient'){patients.push({id:Date.now(),name:d.name,cpf:d.cpf||'Não informado',phone:d.phone||'Não informado',status:'Aguardando'});save();close();go('patients')}
+if(action==='arrival'){queue.push({id:Date.now(),name:d.name,type:d.type,time:new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}),status:'Aguardando'});save();close();go('queue')}
+if(action==='dispense'){let m=meds.find(x=>x.name===d.medicine),n=Number(d.qty);if(!m||n<1||n>m.stock){alert('Quantidade indisponível.');return}m.stock-=n;disp.unshift({patient:d.patient,medicine:d.medicine,qty:n,date:'Agora'});save();close();go('pharmacy')}
+};
+$('view').onclick=e=>{let b=e.target.closest('button');if(!b)return;
+if(b.dataset.add==='patient')modal('Cadastrar paciente','<label>Nome completo</label><input name="name" required><label>CPF fictício</label><input name="cpf"><label>Telefone</label><input name="phone">','patient');
+if(b.dataset.add==='arrival')modal('Registrar chegada','<label>Paciente</label><select name="name">'+patients.map(p=>`<option>${esc(p.name)}</option>`).join('')+'<option>Paciente demonstrativo novo</option></select><label>Tipo de atendimento</label><select name="type"><option>Consulta médica</option><option>Enfermagem</option><option>Vacinação</option><option>Farmácia</option></select>','arrival');
+if(b.dataset.add==='dispense')modal('Nova dispensação','<label>Paciente</label><select name="patient">'+patients.map(p=>`<option>${esc(p.name)}</option>`).join('')+'</select><label>Medicamento</label><select name="medicine">'+meds.map(m=>`<option>${esc(m.name)}</option>`).join('')+'</select><label>Quantidade</label><input name="qty" type="number" min="1" value="1" required>','dispense');
+if(b.hasAttribute('data-call')){let n=queue.find(x=>x.status==='Aguardando');if(n)n.status='Em atendimento';else alert('Não há pacientes aguardando.');save();render()}
+if(b.dataset.change){let n=queue.find(x=>x.id==b.dataset.change);if(n)n.status=n.status==='Aguardando'?'Em atendimento':'Concluído';let p=patients.find(x=>x.name===n?.name);if(p&&n.status==='Concluído')p.status='Concluído';save();render()}
+};
+$('view').oninput=e=>{if(e.target.id==='search'||e.target.id==='filter'){let q=($('search')?.value||'').toLowerCase(),f=$('filter')?.value||'';$('prows').innerHTML=patientRows(patients.filter(p=>(p.name.toLowerCase().includes(q)||p.cpf.toLowerCase().includes(q))&&(!f||p.status===f)))}};
+render();
+initPrivacy();
+</script></body></html>
